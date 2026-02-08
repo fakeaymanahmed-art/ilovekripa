@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All the Little Reasons</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="sparkle-layer"></div>
+    <div class="heart-layer"></div>
+    <div class="confetti-layer"></div>
+
+    <main class="page">
+      <section class="card">
+        <span class="badge">🫶 Level 2: Affection</span>
+        <h2>Small moments, giant feelings</h2>
+        <p>
+          You make ordinary days feel cinematic. These are some favorites from the highlight reel in my heart.
+        </p>
+
+        <div class="gallery">
+          <div class="tile">Your laugh that heals everything</div>
+          <div class="tile">The way you say “hi” like a melody</div>
+          <div class="tile">How calm the world feels beside you</div>
+        </div>
+
+        <div class="button-row">
+          <button class="btn" id="continue">One more page, princess 🎀</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('continue').addEventListener('click', () => {
+        ValentineUI.nextWithFade('playful.html');
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For My Favorite Girl</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="sparkle-layer"></div>
+    <div class="heart-layer"></div>
+    <div class="confetti-layer"></div>
+
+    <main class="page">
+      <section class="card">
+        <span class="badge">🎀 Private Invitation</span>
+        <h1>Hi pretty girl... I built something just for you</h1>
+        <p>
+          This little world is made with soft hearts, warm memories, and one big question waiting at the end.
+          Take my hand and step inside?
+        </p>
+        <div class="button-row">
+          <button class="btn" id="startJourney">Open our story 💌</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById('startJourney').addEventListener('click', () => {
+        ValentineUI.nextWithFade('curiosity.html');
+      });
+    </script>
+  </body>
+</html>
