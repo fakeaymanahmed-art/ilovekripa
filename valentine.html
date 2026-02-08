@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will You Be My Valentine?</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="sparkle-layer"></div>
+    <div class="heart-layer"></div>
+    <div class="confetti-layer"></div>
+
+    <main class="page">
+      <section class="card">
+        <span class="badge">💌 Final Question</span>
+        <h1>Will you be my Valentine?</h1>
+        <p>
+          Not just for one day. For all the soft mornings, silly giggles, and pink sunsets we can keep collecting together.
+        </p>
+
+        <div class="button-row">
+          <button class="btn" id="yesBtn">Yes, of course 💖</button>
+          <button class="btn secondary" id="yesAlsoBtn">Absolutely yes 🎀</button>
+        </div>
+
+        <p class="reveal" id="result"></p>
+      </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      const result = document.getElementById('result');
+      const celebrate = () => {
+        result.textContent = 'You just made this the cutest love story ever. I love you. 💞';
+        ValentineUI.burstConfetti();
+      };
+
+      document.getElementById('yesBtn').addEventListener('click', celebrate);
+      document.getElementById('yesAlsoBtn').addEventListener('click', celebrate);
+    </script>
+  </body>
+</html>

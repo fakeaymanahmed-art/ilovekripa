@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Playful Checkpoint</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="sparkle-layer"></div>
+    <div class="heart-layer"></div>
+    <div class="confetti-layer"></div>
+
+    <main class="page">
+      <section class="card">
+        <span class="badge">🎠 Level 3: Playful</span>
+        <h2>Type the magic word I always call you</h2>
+        <input id="magicWord" class="input" placeholder="Hint: a royal + cute nickname" />
+        <div class="button-row">
+          <button class="btn" id="checkWord">Check 💭</button>
+        </div>
+        <p id="wordReply" class="reveal"></p>
+      </section>
+    </main>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      const input = document.getElementById('magicWord');
+      const reply = document.getElementById('wordReply');
+
+      document.getElementById('checkWord').addEventListener('click', () => {
+        const value = input.value.trim().toLowerCase();
+        if (value.includes('princess')) {
+          reply.textContent = 'Correct, my princess. Last page unlocked. 💘';
+          ValentineUI.burstConfetti();
+          setTimeout(() => ValentineUI.nextWithFade('valentine.html'), 900);
+        } else {
+          reply.textContent = 'Close, but my heart says try “princess.” 👑';
+        }
+      });
+    </script>
+  </body>
+</html>
